@@ -1,6 +1,6 @@
 # Hulutera Advertisement Strategy
 
-## 1. Social Media (Facebook, others, ...)
+## 1. Social Media (Facebook, others, Google Ads, ...)
    -
 ## 2. Mass Media Outlets, for later, ebs, tv and radio
    -
