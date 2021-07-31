@@ -5,11 +5,14 @@
 ## 2. Mass Media Outlets, for later, ebs, tv and radio
    -
 ## 3. Addis Fortune, Capital, Ethiopia-Reporter
+**   AP: Wende - Capital**
+**   AP: Abiy  - Fortune**
 
 ## 4. Marketing personnel
    How much (Salary)?
       2x500SEK - 1000SEK (6000Birr) - one person
    Who?
+**   AP: Wende, Abiy search through friends and networks**
 
 ## Revenue
 - Advertisement via google, near future
