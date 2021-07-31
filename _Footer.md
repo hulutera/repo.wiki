@@ -1,1 +1,1 @@
-lorem ipsum
+Hulutera Advertisment startegy
