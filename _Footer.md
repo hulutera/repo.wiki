@@ -5,8 +5,9 @@
 ## 2. Mass Media Outlets, for later, ebs, tv and radio
    -
 ## 3. Addis Fortune, Capital, Ethiopia-Reporter
-**   AP: Wende - Capital**
-**   AP: Abiy  - Fortune**
+
+**AP: Wende - Capital**
+**AP: Abiy  - Fortune**
 
 ## 4. Marketing personnel
    How much (Salary)?
