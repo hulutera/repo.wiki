@@ -12,7 +12,8 @@
    How much (Salary)?
       2x500SEK - 1000SEK (6000Birr) - one person
    Who?
-**AP**: Wende, Abiy search through friends and networks
+
+****AP**: Wende, Abiy search through friends and networks and check asking price for the job**
 
 ## Revenue
 - Advertisement via google, near future
